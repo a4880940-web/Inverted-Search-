@@ -1,0 +1,4 @@
+#0 :1 :ammu :1 :file5.txt :1 :are :1 :file1.txt :#
+#7 :2 :how :1 :file1.txt :1 :file3.txt :4 :hello :1 :file1.txt :1 :file2.txt :1 :file3.txt :1 :file4.txt :4 :hi :1 :file1.txt :1 :file2.txt :1 :file3.txt :1 :file5.txt :#
+#22 :1 :welcome :1 :file4.txt :#
+#24 :2 :you :1 :file1.txt :1 :file3.txt :#
